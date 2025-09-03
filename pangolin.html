@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Pangolin Test Zone</title>
+    <script src="http://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body>
+    <h1>Pangolin Test</h1>
+    <div id="div1"></div>
+    <script  data-type="module" data-presets="react" type="text/babel">
+        "use strict";
+        import React from 'https://cdn.jsdelivr.net/npm/react@19.1.1/+esm';
+        import {createRoot} from 'https://cdn.jsdelivr.net/npm/react-dom@19.1.1/client/+esm';
+        function ProjectList(props){
+            return <div>
+                    {
+                        props.list.map(
+                            (item,index) => (
+                                <p key={index}>
+                                    <a href={item.Resource}>
+                                    {item.CommonName}
+                                        </a>
+                                </p>
+                                
+                            ) 
+                        )
+                    }        
+            </div>
+        }
+        $.getJSON(
+            "x",
+        function(jsonFromJquery){
+            console.log(jsonFromJquery);
+        const element1 = document.getElementById('div1');
+        const root =createRoot(element1);
+        root.render(<ProjectList list={jsonFromJquery}/>)
+        }
+        );
+    </script>
+</body>
+</html>

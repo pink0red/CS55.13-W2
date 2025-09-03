@@ -1,0 +1,18 @@
+[
+    {
+    "CommonName":"Chinese Pangolin",
+    "Resource":"https://en.wikipedia.org/wiki/Chinese_pangolin"
+    },
+    {
+    "CommonName":"Sunda Pangolin",
+    "Resource":"https://en.wikipedia.org/wiki/Sunda_pangolin"
+    },
+    {
+    "CommonName":"Indian Pangolin",
+    "Resource":"https://en.wikipedia.org/wiki/Indian_pangolin"
+    },
+    {
+    "CommonName":"Philippine Pangolin",
+    "Resource":"https://en.wikipedia.org/wiki/Philippine_pangolin"
+    }
+]
